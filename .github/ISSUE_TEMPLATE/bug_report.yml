@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a problem with sql-login-syncer
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the command line used (redact server names and any password hashes).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows Server 2022
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool version and SQL Server version(s)
+      placeholder: sql-login-syncer 1.0.0, source SQL 2019 CU32, target SQL 2025 RTM
+    validations:
+      required: true
